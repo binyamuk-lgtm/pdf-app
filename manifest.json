@@ -1,0 +1,6 @@
+{
+  "name": "PDF App",
+  "short_name": "PDFApp",
+  "start_url": "index.html",
+  "display": "standalone"
+}
